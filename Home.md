@@ -70,6 +70,7 @@ Usage example code (see [/example.php](https://github.com/Devoter/rtQuery/blob/m
     echo ("Library version: ".$result[0]['Config_val']."\n");
 
 Prepare MySQL Database:
+
     CREATE DATABASE rtquerytest;
     GRANT ALL PRIVILEGES ON rtquerytest.* TO rtquery@localhost IDENTIFIED BY 'rtquery';
     CREATE TABLE `config` (`id` INT(11) NOT NULL AUTO_INCREMENT, `val` VARCHAR(500), `param` VARCHAR(255), PRIMARY KEY(`id`));
