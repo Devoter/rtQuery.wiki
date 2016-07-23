@@ -1,4 +1,4 @@
-Welcome to the rtQuery wiki!
+rtQuery is an abstraction database layer for MySQL/PostgreSQL.
 
 Usage example code (see [/example.php](https://github.com/Devoter/rtQuery/blob/master/example.php)):
 
