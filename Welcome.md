@@ -1,4 +1,4 @@
-rtQuery is an abstraction database layer for MySQL/PostgreSQL.
+ReTech Query is an implementation of abstraction layer between php-logic and SQL for MySQL/PostgreSQL.
 
 Usage example code (see [/example.php](https://github.com/Devoter/rtQuery/blob/master/example.php)):
 
